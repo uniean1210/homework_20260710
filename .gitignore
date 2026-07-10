@@ -1,0 +1,6 @@
+__pycache__/
+output/
+data/*.zip
+data/beijing_multi_temp/
+data/beijing_pm25/
+
